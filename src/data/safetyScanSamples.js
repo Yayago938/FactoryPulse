@@ -1,0 +1,2 @@
+// Bounding boxes use the illustrated sample's 800 × 450 viewBox.
+export const safetyScanSamples=[{id:'illustrated-floor',title:'Illustrated factory floor',path:'safety-sample.svg',width:800,height:450,mode:'Simulated demo',description:'Ten illustrated people; five are shown without helmets.',people:Array.from({length:10},(_,i)=>({id:`person-${i+1}`,label:`Person ${i+1}`,box:{x:48+i*76,y:88,width:74,height:268},helmet:i<5?'Potential missing helmet':'Helmet shown',vest:'Vest shown',issues:i<5?[{id:`person-${i+1}-helmet`,title:'Potential missing safety helmet'}]:[]}))}];

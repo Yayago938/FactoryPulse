@@ -1,6 +1,7 @@
-const ago = (minutes) => new Date(Date.now()-minutes*60000).toISOString();
-const later = (minutes) => new Date(Date.now()+minutes*60000).toISOString();
 export function seedData(){
+  const now = Date.now();
+  const ago = minutes => new Date(now - minutes * 60000).toISOString();
+  const later = minutes => new Date(now + minutes * 60000).toISOString();
   return {
     workers:[
       {id:'W-01',name:'Rahul Sharma',role:'CNC Operator',skills:['CNC'],attendance:'Present',shiftId:'S-1'},
